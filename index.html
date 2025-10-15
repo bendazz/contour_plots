@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Surface + Contour Explorer</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <!-- Plotly.js via CDN -->
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Surface + Contour Explorer</h1>
+    <p class="subtitle">Left: 3D surface • Right: 2D contour</p>
+    <div class="controls" role="group" aria-label="Surface selection">
+      <label for="surface-select">Surface:</label>
+      <select id="surface-select">
+        <option value="paraboloid">Paraboloid (x^2 + y^2)</option>
+        <option value="gaussian">Gaussian bump</option>
+        <option value="bimodal">Bimodal Gaussian</option>
+        <option value="ripples">Ripples</option>
+        <option value="sine">Sine wave</option>
+        <option value="plane">Plane</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="surface" class="panel" aria-label="3D surface plot"></div>
+    <div id="contour" class="panel" aria-label="2D contour plot"></div>
+  </main>
+
+  <footer>
+    <span>Built with Plotly.js</span>
+  </footer>
+
+  <script src="./plot.js"></script>
+</body>
+</html>
